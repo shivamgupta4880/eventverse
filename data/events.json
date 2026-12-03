@@ -1,0 +1,483 @@
+{
+  "events": [
+    {
+      "id": "neon-nights-live",
+      "title": "Neon Nights Live",
+      "category": "Music",
+      "date": "2027-01-16",
+      "time": "19:00",
+      "city": "Mumbai",
+      "venue": "Seaface Arena, Worli",
+      "banner": "banners/neon-nights-live.svg",
+      "bannerAlt": "Pink and purple stage beams over a crowd at a night concert",
+      "prices": {
+        "earlyBird": 999,
+        "regular": 1499,
+        "vip": 3999
+      },
+      "featured": true,
+      "description": "A night of synth-pop and live electronica under a 40-metre LED canopy. Doors open at 6 PM with food trucks and a silent-disco warm-up on the lawn.",
+      "lineup": [
+        "Aria Kapoor (live)",
+        "The Midnight Express",
+        "DJ Saanj"
+      ],
+      "urgency": "Selling fast"
+    },
+    {
+      "id": "devsummit-2027",
+      "title": "DevSummit 2027",
+      "category": "Tech",
+      "date": "2027-02-06",
+      "time": "09:30",
+      "city": "Bengaluru",
+      "venue": "Whitefield Convention Hall",
+      "banner": "banners/devsummit-2027.svg",
+      "bannerAlt": "Cyan circuit lines and a glowing chip on a dark grid",
+      "prices": {
+        "earlyBird": 1299,
+        "regular": 1999,
+        "vip": 4999
+      },
+      "featured": true,
+      "description": "Two tracks of talks on AI products, platform engineering and developer tools, plus hands-on workshops and a hiring lounge. Lunch and coffee included.",
+      "lineup": [
+        "Keynote: Building with on-device AI",
+        "Panel: Scaling UPI-scale systems",
+        "Workshop: Shipping a Next.js app in an hour"
+      ]
+    },
+    {
+      "id": "campus-carnival",
+      "title": "Campus Carnival '27",
+      "category": "College Fest",
+      "date": "2027-02-20",
+      "time": "16:00",
+      "city": "Delhi",
+      "venue": "North Campus Grounds",
+      "banner": "banners/campus-carnival.svg",
+      "bannerAlt": "Ferris wheel lights and confetti over a campus festival",
+      "prices": {
+        "earlyBird": 299,
+        "regular": 499,
+        "vip": 1199
+      },
+      "featured": true,
+      "description": "Delhi's biggest inter-college carnival: battle of the bands, a street-food alley, fashion walk and a headline pro-show at sunset.",
+      "lineup": [
+        "Pro-show: Static Bloom",
+        "Battle of the Bands finals",
+        "Street dance face-off"
+      ],
+      "urgency": "Few seats left"
+    },
+    {
+      "id": "ui-motion-bootcamp",
+      "title": "UI Motion Bootcamp",
+      "category": "Workshop",
+      "date": "2027-01-30",
+      "time": "11:00",
+      "city": "Pune",
+      "venue": "The Studio, Koregaon Park",
+      "banner": "banners/ui-motion-bootcamp.svg",
+      "bannerAlt": "Geometric shapes and motion curves on a green and teal gradient",
+      "prices": {
+        "earlyBird": 799,
+        "regular": 1199,
+        "vip": 2499
+      },
+      "featured": true,
+      "description": "A one-day, hands-on bootcamp on motion design for product UI. Bring a laptop; you will leave with three animated prototypes and the source files.",
+      "lineup": [
+        "Mentor: Riya Deshmukh, product designer",
+        "Mentor: Arjun Mehta, front-end engineer"
+      ],
+      "urgency": "Few seats left"
+    },
+    {
+      "id": "laugh-riot",
+      "title": "Laugh Riot: Open Mic",
+      "category": "Comedy",
+      "date": "2027-01-23",
+      "time": "20:30",
+      "city": "Hyderabad",
+      "venue": "Comedy Cellar, Jubilee Hills",
+      "banner": "banners/laugh-riot.svg",
+      "bannerAlt": "A single microphone under a violet spotlight",
+      "prices": {
+        "earlyBird": 349,
+        "regular": 549,
+        "vip": 1299
+      },
+      "featured": true,
+      "description": "Eight comics, eight minutes each, one mic. Expect new material, crowd work and the occasional bit that bombs spectacularly. 18+ only.",
+      "lineup": [
+        "Host: Kunal R.",
+        "Sana Mirza",
+        "Vikram 'VJ' Joshi",
+        "+5 open-mic spots"
+      ],
+      "urgency": "Selling fast"
+    },
+    {
+      "id": "city-marathon-night",
+      "title": "City Night Run 10K",
+      "category": "Sports",
+      "date": "2027-03-07",
+      "time": "05:30",
+      "city": "Chennai",
+      "venue": "Marina Beach Promenade",
+      "banner": "banners/city-marathon-night.svg",
+      "bannerAlt": "Curved running-track lanes glowing blue at night",
+      "prices": {
+        "earlyBird": 599,
+        "regular": 899,
+        "vip": 1999
+      },
+      "featured": true,
+      "description": "A 10K night run along the sea with a glow-stick start line, live drummers every two kilometres and a breakfast party at the finish.",
+      "lineup": [
+        "5K fun run",
+        "10K timed run",
+        "Finisher medal and breakfast"
+      ]
+    },
+    {
+      "id": "indie-unplugged",
+      "title": "Indie Unplugged",
+      "category": "Music",
+      "date": "2027-02-13",
+      "time": "18:30",
+      "city": "Bengaluru",
+      "venue": "The Courtyard, Indiranagar",
+      "banner": "banners/indie-unplugged.svg",
+      "bannerAlt": "Fairy lights and an acoustic guitar on a small stage",
+      "prices": {
+        "earlyBird": 499,
+        "regular": 799,
+        "vip": 1999
+      },
+      "featured": false,
+      "description": "An intimate acoustic evening in an open courtyard: fairy lights, floor cushions and four indie acts playing stripped-back sets.",
+      "lineup": [
+        "Mehr",
+        "Paper Kites Collective",
+        "Rohan & The Rain"
+      ]
+    },
+    {
+      "id": "ai-builders-meetup",
+      "title": "AI Builders Meetup",
+      "category": "Tech",
+      "date": "2027-01-21",
+      "time": "18:00",
+      "city": "Hyderabad",
+      "venue": "Startup Hub, HITEC City",
+      "banner": "banners/ai-builders-meetup.svg",
+      "bannerAlt": "Glowing nodes of a neural network on a dark background",
+      "prices": {
+        "earlyBird": 0,
+        "regular": 299,
+        "vip": 999
+      },
+      "featured": false,
+      "description": "Monthly meetup for people building with AI. Three lightning demos, an open Q&A and plenty of time to meet other builders.",
+      "lineup": [
+        "Demo: Voice agents in Telugu",
+        "Demo: RAG for legal docs",
+        "Open mic Q&A"
+      ],
+      "urgency": "Free"
+    },
+    {
+      "id": "techno-fest-iit",
+      "title": "Spectrum Tech Fest",
+      "category": "College Fest",
+      "date": "2027-03-12",
+      "time": "10:00",
+      "city": "Mumbai",
+      "venue": "Powai Campus Arena",
+      "banner": "banners/techno-fest-iit.svg",
+      "bannerAlt": "Drone lights forming a grid over a campus arena",
+      "prices": {
+        "earlyBird": 199,
+        "regular": 399,
+        "vip": 999
+      },
+      "featured": false,
+      "description": "Robotics wars, a 24-hour hackathon, drone racing and an electronic pro-show to close the night.",
+      "lineup": [
+        "Robo Wars",
+        "24h Hackathon",
+        "Closing pro-show"
+      ]
+    },
+    {
+      "id": "pottery-weekend",
+      "title": "Weekend Pottery Lab",
+      "category": "Workshop",
+      "date": "2027-02-27",
+      "time": "10:30",
+      "city": "Jaipur",
+      "venue": "Clay House, C-Scheme",
+      "banner": "banners/pottery-weekend.svg",
+      "bannerAlt": "Clay bowls on a potter's wheel in warm light",
+      "prices": {
+        "earlyBird": 1499,
+        "regular": 1899,
+        "vip": 2999
+      },
+      "featured": false,
+      "description": "Two mornings at the wheel with a studio potter. All clay, glazes and firing included; collect your finished pieces a week later.",
+      "lineup": [
+        "Instructor: Meera Sethi",
+        "Max 12 participants"
+      ],
+      "urgency": "Few seats left"
+    },
+    {
+      "id": "sketch-night",
+      "title": "Sketch Night Improv",
+      "category": "Comedy",
+      "date": "2027-02-11",
+      "time": "21:00",
+      "city": "Delhi",
+      "venue": "Hauz Khas Social Stage",
+      "banner": "banners/sketch-night.svg",
+      "bannerAlt": "Theatre masks under a violet spotlight",
+      "prices": {
+        "earlyBird": 399,
+        "regular": 599,
+        "vip": 1499
+      },
+      "featured": false,
+      "description": "Long-form improv built entirely from audience suggestions. No two shows are the same and nobody knows how it ends.",
+      "lineup": [
+        "The Unplanned Co.",
+        "Guest troupe: Jugaad Theatre"
+      ]
+    },
+    {
+      "id": "box-cricket-league",
+      "title": "Box Cricket League Finals",
+      "category": "Sports",
+      "date": "2027-03-20",
+      "time": "17:00",
+      "city": "Pune",
+      "venue": "Turf Arena, Baner",
+      "banner": "banners/box-cricket-league.svg",
+      "bannerAlt": "Floodlit turf with stumps and a cricket ball",
+      "prices": {
+        "earlyBird": 249,
+        "regular": 449,
+        "vip": 899
+      },
+      "featured": false,
+      "description": "Finals night of the city's box cricket league: floodlit turf, live commentary and a DJ between innings.",
+      "lineup": [
+        "Semi-final 1",
+        "Semi-final 2",
+        "Final under lights"
+      ],
+      "urgency": "Selling fast"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Music",
+      "label": "Concerts & Gigs",
+      "icon": "mic",
+      "blurb": "Live sets, indie nights and stadium tours.",
+      "count": 1240
+    },
+    {
+      "name": "Tech",
+      "label": "Tech & Startups",
+      "icon": "laptop",
+      "blurb": "Summits, meetups and hackathons.",
+      "count": 860
+    },
+    {
+      "name": "Sports",
+      "label": "Sports",
+      "icon": "trophy",
+      "blurb": "Runs, leagues and match-day screenings.",
+      "count": 530
+    },
+    {
+      "name": "Comedy",
+      "label": "Comedy & Theatre",
+      "icon": "mask",
+      "blurb": "Stand-up, improv and stage plays.",
+      "count": 710
+    },
+    {
+      "name": "Workshop",
+      "label": "Workshops",
+      "icon": "guitar",
+      "blurb": "Learn guitar, design, pottery and more.",
+      "count": 940
+    },
+    {
+      "name": "College Fest",
+      "label": "College Fests",
+      "icon": "cap",
+      "blurb": "Cultural nights, tech fests and pro-shows.",
+      "count": 380
+    }
+  ],
+  "heroTickets": [
+    {
+      "title": "NEON NIGHTS LIVE",
+      "date": "16 JAN 2027",
+      "city": "MUMBAI",
+      "accent": "#EC4899"
+    },
+    {
+      "title": "DEVSUMMIT 2027",
+      "date": "06 FEB 2027",
+      "city": "BENGALURU",
+      "accent": "#22D3EE"
+    },
+    {
+      "title": "LAUGH RIOT",
+      "date": "23 JAN 2027",
+      "city": "HYDERABAD",
+      "accent": "#7C3AED"
+    },
+    {
+      "title": "CAMPUS CARNIVAL",
+      "date": "20 FEB 2027",
+      "city": "DELHI",
+      "accent": "#F59E0B"
+    }
+  ],
+  "dashboard": {
+    "eventName": "Neon Nights Live",
+    "ticketsSold": 4820,
+    "revenue": 6934500,
+    "checkIns": 3175,
+    "sales": [
+      120,
+      180,
+      160,
+      260,
+      310,
+      290,
+      420,
+      480,
+      455,
+      610,
+      720,
+      815
+    ],
+    "salesLabels": [
+      "W1",
+      "W2",
+      "W3",
+      "W4",
+      "W5",
+      "W6",
+      "W7",
+      "W8",
+      "W9",
+      "W10",
+      "W11",
+      "W12"
+    ]
+  },
+  "stats": [
+    {
+      "label": "Events hosted",
+      "value": 12500,
+      "suffix": "+"
+    },
+    {
+      "label": "Tickets sold",
+      "value": 2400000,
+      "suffix": "+"
+    },
+    {
+      "label": "Cities",
+      "value": 85,
+      "suffix": ""
+    },
+    {
+      "label": "Organizers",
+      "value": 3200,
+      "suffix": "+"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ananya R.",
+      "role": "Festival organizer",
+      "quote": "We moved our college fest to EventVerse and the gate queue vanished. QR check-in took under three seconds a person."
+    },
+    {
+      "name": "Kabir M.",
+      "role": "Concert-goer",
+      "quote": "Found a gig, paid with UPI and had my ticket before the lift reached my floor. That's the whole review."
+    },
+    {
+      "name": "Meera K.",
+      "role": "Workshop host",
+      "quote": "The live sales dashboard told me exactly when to open a second batch. It sold out by Thursday."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I get a refund?",
+      "a": "If an event is cancelled you get a full refund to your original payment method within 5–7 working days. For other cases, each event shows its own refund window on the booking page; most allow refunds up to 48 hours before doors open."
+    },
+    {
+      "q": "Can I transfer my ticket to a friend?",
+      "a": "Yes. Open My Tickets, pick the ticket and choose Transfer. Your friend gets a fresh QR code and yours stops working, so screenshots can't be reused."
+    },
+    {
+      "q": "When should I arrive?",
+      "a": "Entry usually opens 60 minutes before the start time shown on your ticket. Big concerts and fests can open earlier; the exact gate time is on the event page and in your confirmation email."
+    },
+    {
+      "q": "What happens if the event is cancelled or postponed?",
+      "a": "Cancelled: automatic full refund, no action needed. Postponed: your ticket stays valid for the new date, or you can ask for a full refund within 7 days of the announcement."
+    },
+    {
+      "q": "How and when do organizers get paid?",
+      "a": "Ticket revenue, minus the platform fee, is paid out to the organizer's bank account within 2 working days after the event. Live sales and payout status are visible in the organizer dashboard."
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Free events",
+      "price": "₹0",
+      "note": "No fees for you or your guests",
+      "points": [
+        "Unlimited RSVPs",
+        "QR check-in app",
+        "Guest list export"
+      ]
+    },
+    {
+      "name": "Paid events",
+      "price": "2% + GST",
+      "note": "per ticket sold",
+      "points": [
+        "UPI, cards and netbanking",
+        "Live sales dashboard",
+        "Discount codes and early-bird tiers"
+      ],
+      "highlight": true
+    },
+    {
+      "name": "Payouts",
+      "price": "2 days",
+      "note": "working days after the event",
+      "points": [
+        "Direct to your bank account",
+        "Itemised settlement report",
+        "GST-ready invoices"
+      ]
+    }
+  ]
+}
