@@ -1,3 +1,17 @@
+# EventVerse Event Planner
+
+The home page is now the **EventVerse Event Planner**: a wine-and-gold page for planning any event in India (shaadi, birthdays, corporate, concerts, pujas) with a 3D stage that changes per event, event types, curated packages, vendors with booking, invites/tickets with QR gate passes, and a schedule and budget planner. All data is sample data kept in the browser (`localStorage`).
+
+Where it lives:
+
+- `app/page.tsx` renders the static markup from `components/plannerMarkup.ts`.
+- `app/planner.css` holds all of its styles; fonts (Cormorant Garamond, Jost, Tiro Devanagari Hindi) load from Google Fonts in `app/layout.tsx`.
+- `components/PlannerBoot.tsx` loads `public/vendor/qrcode.min.js`, `public/vendor/three-r128.min.js` and then `public/planner.js`, which fills in the page and runs the 3D stage.
+
+The earlier ticketing landing page (described below) is still in `components/` but no longer used by the home page.
+
+---
+
 # EventVerse: 3D landing and demo page
 
 A single-page demo for **EventVerse**, an event management and ticketing platform. It shows the product off with a 3D concert stage, a scroll-driven story, an event carousel and a working (fake) checkout. There is no backend: everything comes from [`data/events.json`](data/events.json).
